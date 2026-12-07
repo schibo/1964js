@@ -2,7 +2,7 @@
 
 
 # 1964js
-This is the first Nintendo 64 emulator for JavaScript.
+This is the first Nintendo 64 emulator for JavaScript. Proudly made by humans without AI.
 
 # Building the source
 
